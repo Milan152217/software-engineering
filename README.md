@@ -1,79 +1,71 @@
 
-# Lapuan Lepakot ry – Club Website
+# Software Engineering – Lasers and Feelings
 
-## Project Description
+## Background
 
-This project aims to develop a simple, user-friendly and mobile-responsive website for Lapuan Lepakot ry, a floorball club located in Lapua, Finland.
+Lasers and Feelings is a science fiction roleplaying game
+in which players act as members of a spaceship crew.
+The players explore space, encounter aliens and complete
+different missions under the guidance of a Game Manager.
 
-The website helps players, parents and new members easily access match schedules, training information, match results, team details and club contact information.
+## Introduction
 
-## Project Objectives
+The goal of this project is to develop software that
+helps players and the Game Manager play Lasers and Feelings.
 
-- Provide important club information in one place.
-- Improve communication between the club, players and parents.
-- Make match and training schedules easily accessible.
-- Encourage new players to join the club.
-- Provide a simple and responsive website design.
+The main purpose of the software is to support dice
+rolling, character management and adventure generation.
+The software should be accessible through a modern
+web browser and easy to use.
 
-## Main Features
+## Dictionary
 
-- Upcoming match schedules and past results.
-- Weekly training schedules.
-- Junior, men's and women's team information.
-- Free trial practice registration form.
-- Club contact information.
-- Mobile-friendly design and easy navigation.
+- GM: Game Manager responsible for managing the game.
+- Player: A person participating in the game.
+- Dice Roll: A random number between 1 and 6.
+- Character Name: The name selected by a player.
+- Character Style: The personality or style of a character.
+- Character Role: The responsibility of a character.
+- User Story: A software requirement written from
+  the user's perspective.
 
-## Website Structure
+## Requirements
 
-| File | Description |
-|---|---|
-| index.html | Homepage and club introduction |
-| about.html | Club and team information |
-| listing.html | Match results and training schedules |
-| contact.html | Contact information and registration form |
+### Player User Stories
 
-## Technologies and Tools
+- US01: As a player, I want to roll a dice, so that
+  I can determine the success of my actions.
 
-- HTML5
-- CSS3
-- JavaScript
+- US02: As a player, I want to give my character a name,
+  so that I can identify my character during the game.
+
+- US03: As a player, I want to select my character's
+  style and role, so that I can personalize my character.
+
+- US04: As a player, I want to save my character
+  information, so that I can use it in future sessions.
+
+- US05: As a player, I want to set my character number,
+  so that I can compare it with my dice roll result.
+
+### Game Manager User Stories
+
+- US06: As a GM, I want to use the software in a modern
+  web browser, so that I can access it easily.
+
+- US07: As a GM, I want to roll a dice, so that I can
+  generate random adventures for the players.
+
+## Development Tools
+
 - Visual Studio Code
 - Git
 - GitHub
-
-## Design and Brand Colours
-
-The website uses a warm, old-paper design with brown accents.
-
-- Text: #2e2a24
-- Background: #f3ead8
-- Accent: #8a5a2b
-
-## Target Audience
-
-- Parents and guardians
-- Current players
-- New players and families
-- Club members
-
-## Project Limitations
-
-The initial version uses sample schedules, results and placeholder content until official information is received from the club.
-
-The registration form is a demonstration and requires future integration with the club's email system.
-
-## Future Development
-
-- Add official club photographs and logos.
-- Update confirmed match and training schedules.
-- Integrate the registration form with the club's email system.
-- Improve website functionality based on customer feedback.
 
 ## Developer
 
 Milan Devkota
 
-Bachelor of Engineering – Automation Engineering
-
 Seinäjoki University of Applied Sciences (SeAMK)
+
+Software Engineering – Fall 2026
