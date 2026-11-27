@@ -48,6 +48,15 @@ web browser and easy to use.
 - US05: As a player, I want to set my character number,
   so that I can compare it with my dice roll result.
 
+  
+- US08: As a player, I want to view my previous dice roll
+  results, so that I can keep track of my actions during
+  the game.
+
+- US09: As a player, I want to edit my character
+  information, so that I can update my character when needed.
+
+
 ### Game Manager User Stories
 
 - US06: As a GM, I want to use the software in a modern
@@ -55,6 +64,14 @@ web browser and easy to use.
 
 - US07: As a GM, I want to roll a dice, so that I can
   generate random adventures for the players.
+
+
+- US10: As a GM, I want to view all player characters,
+  so that I can manage the game session efficiently.
+
+- US11: As a GM, I want to create and save spaceship
+  information, so that I can use it during the game session.
+
 
 ## Development Tools
 
