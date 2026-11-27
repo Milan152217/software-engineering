@@ -68,13 +68,11 @@ and Sprint 1 Backlog according to their priority.
 
 ### Sprint 1 Backlog
 
-- (Not started) US06: As a GM, I want to use the software
+- (Done) US06: As a GM, I want to use the software
   in a modern web browser, so that I can access it easily.
 
-- (Not started) US01: As a player, I want to roll a dice,
+- (Done) US01: As a player, I want to roll a dice,
   so that I can determine the success of my actions.
-
-
 
 
 ## Development Tools
