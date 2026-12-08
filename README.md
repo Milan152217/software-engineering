@@ -31,25 +31,10 @@ web browser and easy to use.
 
 ## Requirements
 
-
-## Requirements
-
-The requirements are organized into the Product Backlog
-and Sprint 1 Backlog according to their priority.
+The requirements are organized into the Product Backlog,
+Sprint 1 Backlog and Sprint 2 Backlog according to their priority.
 
 ### Product Backlog
-
-- US05: As a player, I want to set my character number,
-  so that I can compare it with my dice roll result.
-
-- US02: As a player, I want to give my character a name,
-  so that I can identify my character during the game.
-
-- US03: As a player, I want to select my character's
-  style and role, so that I can personalize my character.
-
-- US04: As a player, I want to save my character
-  information, so that I can use it in future sessions.
 
 - US07: As a GM, I want to roll a dice, so that I can
   generate random adventures for the players.
@@ -74,6 +59,29 @@ and Sprint 1 Backlog according to their priority.
 - (Done) US01: As a player, I want to roll a dice,
   so that I can determine the success of my actions.
 
+### Sprint 1 Review
+
+Both US06 and US01 were successfully implemented
+and tested during Sprint 1.
+
+The dice rolling application was published using GitHub Pages.
+
+### Sprint 2 Backlog
+
+The goal of Sprint 2 is to develop character management
+functionality and improve the existing dice rolling application.
+
+- (Not started) US05: As a player, I want to set my character
+  number, so that I can compare it with my dice roll result.
+
+- (Not started) US02: As a player, I want to give my character
+  a name, so that I can identify my character during the game.
+
+- (Not started) US03: As a player, I want to select my character's
+  style and role, so that I can personalize my character.
+
+- (Not started) US04: As a player, I want to save my character
+  information, so that I can use it in future sessions.
 
 ## Development Tools
 
