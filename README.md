@@ -79,7 +79,7 @@ functionality and improve the existing dice rolling application.
 - (Done) US03: As a player, I want to select my character's
   style and role, so that I can personalize my character.
 
-- (Not started) US04: As a player, I want to save my character
+- (In progress) US04: As a player, I want to save my character
   information, so that I can use it in future sessions.
 
 ## Development Tools
