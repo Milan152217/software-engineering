@@ -82,6 +82,23 @@ functionality and improve the existing dice rolling application.
 - (Done) US04: As a player, I want to save my character
   information, so that I can use it in future sessions.
 
+### Sprint 2 Review
+
+The following user stories were successfully implemented
+and tested during Sprint 2:
+
+- US05: Character number selection and dice comparison.
+- US02: Character name functionality.
+- US03: Character style and role selection.
+- US04: Saving and loading character information using localStorage.
+
+All four planned user stories were successfully completed.
+
+The application now supports character management, dice rolling,
+dice comparison and saving character information for future sessions.
+
+The remaining user stories will be considered in future sprints.
+
 ## Development Tools
 
 - Visual Studio Code
