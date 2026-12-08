@@ -73,7 +73,7 @@ functionality and improve the existing dice rolling application.
 - (Done) US05: As a player, I want to set my character
   number, so that I can compare it with my dice roll result.
 
-- (Not started) US02: As a player, I want to give my character
+- (In progress) US02: As a player, I want to give my character
   a name, so that I can identify my character during the game.
 
 - (Not started) US03: As a player, I want to select my character's
