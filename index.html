@@ -16,7 +16,13 @@
 
     <main>
         <section class="dice-container">
-            <h2>Dice Roller</h2>
+            <h2>Character Profile</h2>
+
+            <label for="characterName">Character Name</label>
+            <input type="text" id="characterName"
+                   placeholder="Enter character name" maxlength="60">
+
+            <p id="characterSummary">Character: Unnamed</p>
 
             <label for="characterNumber">Select Character Number</label>
 
@@ -26,6 +32,8 @@
                 <option value="4">4</option>
                 <option value="5">5</option>
             </select>
+
+            <h2>Dice Roller</h2>
 
             <div id="dice">?</div>
 
