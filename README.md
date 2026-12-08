@@ -1,4 +1,3 @@
-
 # Software Engineering – Lasers and Feelings
 
 ## Background
@@ -71,7 +70,7 @@ The dice rolling application was published using GitHub Pages.
 The goal of Sprint 2 is to develop character management
 functionality and improve the existing dice rolling application.
 
-- (Not started) US05: As a player, I want to set my character
+- (In progress) US05: As a player, I want to set my character
   number, so that I can compare it with my dice roll result.
 
 - (Not started) US02: As a player, I want to give my character
