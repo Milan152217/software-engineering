@@ -16,16 +16,34 @@
 
     <main>
         <section class="dice-container">
+
             <h2>Character Profile</h2>
 
             <label for="characterName">Character Name</label>
             <input type="text" id="characterName"
                    placeholder="Enter character name" maxlength="60">
 
+            <label for="characterStyle">Character Style</label>
+            <select id="characterStyle">
+                <option value="">Select Style</option>
+                <option>Curious</option>
+                <option>Bold</option>
+                <option>Calm</option>
+                <option>Friendly</option>
+            </select>
+
+            <label for="characterRole">Character Role</label>
+            <select id="characterRole">
+                <option value="">Select Role</option>
+                <option>Pilot</option>
+                <option>Engineer</option>
+                <option>Medic</option>
+                <option>Exploration Specialist</option>
+            </select>
+
             <p id="characterSummary">Character: Unnamed</p>
 
             <label for="characterNumber">Select Character Number</label>
-
             <select id="characterNumber">
                 <option value="2">2</option>
                 <option value="3" selected>3</option>
@@ -40,6 +58,7 @@
             <button id="rollButton">Roll Dice</button>
 
             <p id="result" aria-live="polite">Ready to roll!</p>
+
             <p id="comparison" aria-live="polite"></p>
 
         </section>

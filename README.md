@@ -76,7 +76,7 @@ functionality and improve the existing dice rolling application.
 - (Done) US02: As a player, I want to give my character
   a name, so that I can identify my character during the game.
 
-- (In progress) US03: As a player, I want to select my character's
+- (Done) US03: As a player, I want to select my character's
   style and role, so that I can personalize my character.
 
 - (Not started) US04: As a player, I want to save my character

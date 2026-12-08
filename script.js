@@ -5,7 +5,10 @@ const dice = document.getElementById("dice");
 const result = document.getElementById("result");
 const characterNumber = document.getElementById("characterNumber");
 const comparison = document.getElementById("comparison");
+
 const characterName = document.getElementById("characterName");
+const characterStyle = document.getElementById("characterStyle");
+const characterRole = document.getElementById("characterRole");
 const characterSummary = document.getElementById("characterSummary");
 
 let lastRoll = null;
@@ -35,13 +38,23 @@ function rollDice() {
     compareRoll();
 }
 
-function updateCharacterName() {
+function updateCharacter() {
 
     const name = characterName.value.trim() || "Unnamed";
+    const style = characterStyle.value || "Not selected";
+    const role = characterRole.value || "Not selected";
 
-    characterSummary.textContent = "Character: " + name;
+    characterSummary.textContent =
+        "Character: " + name +
+        " | Style: " + style +
+        " | Role: " + role;
 }
 
 rollButton.addEventListener("click", rollDice);
 characterNumber.addEventListener("change", compareRoll);
-characterName.addEventListener("input", updateCharacterName);
+
+characterName.addEventListener("input", updateCharacter);
+characterStyle.addEventListener("change", updateCharacter);
+characterRole.addEventListener("change", updateCharacter);
+
+updateCharacter();
