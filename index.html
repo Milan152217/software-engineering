@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,20 +11,29 @@
 
     <header>
         <h1>Lasers & Feelings</h1>
-        <p>Game Assistant - Sprint 1</p>
+        <p>Game Assistant - Sprint 2</p>
     </header>
 
     <main>
         <section class="dice-container">
             <h2>Dice Roller</h2>
 
-            <p>Roll the dice to determine your next action.</p>
+            <label for="characterNumber">Select Character Number</label>
+
+            <select id="characterNumber">
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
 
             <div id="dice">?</div>
 
             <button id="rollButton">Roll Dice</button>
 
             <p id="result" aria-live="polite">Ready to roll!</p>
+            <p id="comparison" aria-live="polite"></p>
+
         </section>
     </main>
 

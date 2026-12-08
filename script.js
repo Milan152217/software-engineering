@@ -1,20 +1,38 @@
-
-// Lasers and Feelings
-// Sprint 1 - Dice Rolling Functionality
+// Sprint 2 - Character Number and Dice Rolling
 
 const rollButton = document.getElementById("rollButton");
 const dice = document.getElementById("dice");
 const result = document.getElementById("result");
+const characterNumber = document.getElementById("characterNumber");
+const comparison = document.getElementById("comparison");
+
+let lastRoll = null;
+
+function compareRoll() {
+
+    if (lastRoll === null) return;
+
+    const number = Number(characterNumber.value);
+
+    if (lastRoll < number) {
+        comparison.textContent = "Dice roll is below your character number.";
+    } else if (lastRoll > number) {
+        comparison.textContent = "Dice roll is above your character number.";
+    } else {
+        comparison.textContent = "Dice roll matches your character number!";
+    }
+}
 
 function rollDice() {
-    // Generate a random number between 1 and 6
-    const diceResult = Math.floor(Math.random() * 6) + 1;
 
-    // Display the dice result
-    dice.textContent = diceResult;
+    lastRoll = Math.floor(Math.random() * 6) + 1;
 
-    // Display the result message
-    result.textContent = "You rolled: " + diceResult;
+    dice.textContent = lastRoll;
+
+    result.textContent = "You rolled: " + lastRoll;
+
+    compareRoll();
 }
 
 rollButton.addEventListener("click", rollDice);
+characterNumber.addEventListener("change", compareRoll);
